@@ -1,4 +1,4 @@
 # demo
 this is my first git repository
 <br>
-author - mitul vipani
+author - mitul c vipani
